@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>لیست مطالعه</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>لیست مطالعه</h1>
+        <p>وضعیت: want / reading / done</p>
+        <div class="stats">
+            <div class="card">
+                <h3>می‌خواهم</h3>
+                <span id="wantCount">0</span>
+            </div>
+            <div class="card">
+                <h3>در حال خواندن</h3>
+                <span id="readingCount">0</span>
+            </div>
+            <div class="card">
+                <h3>تمام شده</h3>
+                <span id="doneCount">0</span>
+            </div>
+        </div>
+        <form id="bookForm">
+            <input
+                type="text"
+                id="title"
+                placeholder="عنوان کتاب">
+            <input
+                type="text"
+                id="author"
+                placeholder="نویسنده">
+            <button type="submit">
+                افزودن
+            </button>
+        </form>
+        <div class="filters">
+            <button class="filter active" data-filter="all">
+                همه
+            </button>
+            <button class="filter" data-filter="want">
+                می‌خواهم
+            </button>
+            <button class="filter" data-filter="reading">
+                در حال خواندن
+            </button>
+            <button class="filter" data-filter="done">
+                تمام شده
+            </button>
+        </div>
+        <div id="bookList"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
